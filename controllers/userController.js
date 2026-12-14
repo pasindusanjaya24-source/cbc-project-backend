@@ -59,7 +59,8 @@ export function loginUser(req,res){
 
                     res.json({
                         token:token,
-                        message:"login succesfully!"
+                        message:"login succesfully!",
+                        role:user.role
                     })
                 }else{
                     res.status(403).json({
